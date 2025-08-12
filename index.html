@@ -1,0 +1,744 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fucentia - Autonomous Refineries</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.site-header {
+    background-color: var(--color-bg-dark-blue);
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+  }
+  .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+  }
+  .logo img {
+    width: 118px;
+    height: 50px;
+  }
+  .main-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 32px;
+  }
+  .main-nav a {
+    font-size: 18px;
+    line-height: 27px;
+    transition: color 0.3s;
+  }
+  .main-nav a:hover {
+    color: #a0a0a0;
+  }
+  @media (max-width: 1024px) {
+    .main-nav {
+      display: none; /* Simple hide for mobile, would need JS for a hamburger menu */
+    }
+    .header-container {
+      justify-content: space-between;
+    }
+  }
+
+/* CSS for section section:hero */
+#hero {
+    background-color: var(--color-bg-dark);
+  }
+  .hero-content {
+    display: flex;
+    gap: 80px;
+    margin-bottom: 80px;
+  }
+  .hero-text-column {
+    flex: 1;
+  }
+  .hero-desc-column {
+    flex: 1;
+    padding-top: 10px;
+  }
+  .hero-headline {
+    font-family: var(--font-heading);
+    font-size: 84px;
+    line-height: 1;
+    font-weight: 700;
+    letter-spacing: -0.84px;
+    margin: 0;
+  }
+  .hero-description {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .hero-image {
+    width: 100%;
+    border-radius: 16px;
+  }
+  @media (max-width: 1024px) {
+    .hero-content {
+      flex-direction: column;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .hero-headline {
+      font-size: 60px;
+    }
+  }
+  @media (max-width: 768px) {
+    .hero-headline {
+      font-size: 48px;
+    }
+    .hero-description {
+      font-size: 18px;
+    }
+  }
+
+/* CSS for section section:about */
+.about-heading {
+    font-family: var(--font-heading);
+    font-size: 60px;
+    line-height: 1;
+    font-weight: 700;
+    margin: 0;
+  }
+  .about-text-wrapper p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0 0 1em 0;
+  }
+  .about-text-wrapper p:last-child {
+    margin-bottom: 0;
+  }
+  @media (max-width: 768px) {
+    .about-heading {
+      font-size: 48px;
+    }
+    .about-text-wrapper p {
+      font-size: 18px;
+    }
+  }
+
+/* CSS for section section:tech-stack */
+.tech-stack-title {
+    font-family: var(--font-heading);
+    font-size: 48px;
+    line-height: 1;
+    font-weight: 700;
+    margin: 0 0 80px 0;
+  }
+  .tech-stack-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 64px 48px;
+  }
+  .tech-item {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  .tech-item-img {
+    width: 100%;
+    aspect-ratio: 394 / 240;
+    object-fit: cover;
+    border-radius: 16px;
+  }
+  .tech-item-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .tech-item-heading {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    line-height: 1.1;
+    font-weight: 700;
+    margin: 0;
+  }
+  .tech-item-text {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  @media (max-width: 1024px) {
+    .tech-stack-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  @media (max-width: 768px) {
+    .tech-stack-title {
+      font-size: 40px;
+      margin-bottom: 40px;
+    }
+    .tech-stack-grid {
+      grid-template-columns: 1fr;
+      gap: 48px;
+    }
+    .tech-item-heading {
+      font-size: 28px;
+    }
+  }
+
+/* CSS for section section:products */
+.products-image {
+    width: 100%;
+    border-radius: 16px;
+  }
+  .products-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .products-heading {
+    font-family: var(--font-heading);
+    font-size: 48px;
+    line-height: 1;
+    font-weight: 700;
+    margin: 0;
+  }
+  .products-text {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .products-list {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .products-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+  .products-list img {
+    width: 24px;
+    height: 24px;
+    margin-top: 3px;
+  }
+  @media (max-width: 768px) {
+    .products-heading { font-size: 40px; }
+    .products-text { font-size: 18px; }
+    .products-list li { font-size: 16px; }
+  }
+
+/* CSS for section section:applications */
+.applications-image {
+    width: 100%;
+    border-radius: 16px;
+  }
+  .applications-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .applications-heading {
+    font-family: var(--font-heading);
+    font-size: 48px;
+    line-height: 1;
+    font-weight: 700;
+    margin: 0;
+  }
+  .applications-text {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .applications-list {
+    list-style: none;
+    padding: 16px 0 0 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .applications-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+  .applications-list img {
+    width: 24px;
+    height: 24px;
+    margin-top: 3px;
+  }
+  @media (max-width: 1024px) {
+    .grid-2-col .applications-image-wrapper {
+        order: -1;
+    }
+  }
+  @media (max-width: 768px) {
+    .applications-heading { font-size: 40px; }
+    .applications-text { font-size: 18px; }
+    .applications-list li { font-size: 16px; }
+  }
+
+/* CSS for section section:why-now */
+.why-now-image {
+    width: 100%;
+    border-radius: 16px;
+  }
+  .why-now-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .why-now-heading {
+    font-family: var(--font-heading);
+    font-size: 48px;
+    line-height: 1;
+    font-weight: 700;
+    margin: 0;
+  }
+  .why-now-text {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .why-now-list {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .why-now-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+  .why-now-list img {
+    width: 24px;
+    height: 24px;
+    margin-top: 3px;
+  }
+  @media (max-width: 768px) {
+    .why-now-heading { font-size: 40px; }
+    .why-now-text { font-size: 18px; }
+    .why-now-list li { font-size: 16px; }
+  }
+
+/* CSS for section section:cta */
+.cta-heading {
+    font-family: var(--font-heading);
+    font-size: 60px;
+    line-height: 1;
+    font-weight: 700;
+    margin: 0;
+  }
+  .cta-content-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  .cta-content-wrapper p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .cta-btn {
+    padding: 10px 24px;
+  }
+  @media (max-width: 768px) {
+    .cta-heading {
+      font-size: 48px;
+    }
+    .cta-content-wrapper p {
+      font-size: 18px;
+    }
+  }
+
+/* CSS for section section:contact */
+.contact-top-content {
+    display: flex;
+    gap: 80px;
+    margin-bottom: 80px;
+  }
+  .contact-heading-wrapper {
+    flex: 1;
+  }
+  .contact-info-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .contact-heading {
+    font-family: var(--font-heading);
+    font-size: 60px;
+    line-height: 1;
+    font-weight: 700;
+    margin: 0;
+  }
+  .contact-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .contact-item img {
+    width: 24px;
+    height: 24px;
+    margin-top: 4px;
+  }
+  .contact-item-text h3 {
+    font-family: var(--font-heading);
+    font-size: 26px;
+    line-height: 1.1;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+  }
+  .contact-item-text p, .contact-item-text a {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .contact-item-text a {
+    text-decoration: underline;
+  }
+  .contact-image {
+    width: 100%;
+    border-radius: 16px;
+  }
+  @media (max-width: 1024px) {
+    .contact-top-content {
+      flex-direction: column;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+  }
+  @media (max-width: 768px) {
+    .contact-heading {
+      font-size: 48px;
+    }
+    .contact-item-text h3 {
+      font-size: 22px;
+    }
+    .contact-item-text p, .contact-item-text a {
+      font-size: 16px;
+    }
+  }
+
+/* CSS for section section:footer */
+.site-footer {
+    background-color: var(--color-bg-dark);
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 80px;
+  }
+  .footer-logo img {
+    width: 122px;
+    height: 52px;
+  }
+  .footer-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+  }
+  .footer-nav a {
+    font-size: 16px;
+    font-weight: 600;
+  }
+  .footer-divider {
+    border: none;
+    height: 2px;
+    background-color: #ffffff;
+    margin: 0 0 32px 0;
+  }
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    font-size: 16px;
+  }
+  .copyright {
+    margin: 0;
+  }
+  .footer-legal-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+  @media (max-width: 1024px) {
+    .footer-top {
+      flex-direction: column;
+      gap: 32px;
+      margin-bottom: 40px;
+    }
+    .footer-bottom {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  }
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header id="header" class="site-header">
+  <div class="container header-container">
+    <a href="#hero" class="logo">
+      <img src="images/8971a70686c7d3ab2fedb7757f6ca5b284ddd42d.png" alt="Fucentia Logo">
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#tech-stack">Technology</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#applications">Applications</a></li>
+        <li><a href="#why-now">Why Now</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="#contact" class="btn">Contact Us</a>
+    </div>
+  </div>
+</header>
+<section id="hero" class="section-padding">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text-column">
+        <h1 class="hero-headline">Autonomous Refineries That Build in Space, Not on Earth</h1>
+      </div>
+      <div class="hero-desc-column">
+        <p class="hero-description">Lucentia designs machines that extract, process, and convert asteroid rock, orbital debris, and lunar soil into usable fuel, parts, and infrastructure, without astronauts or Earth-based support.</p>
+      </div>
+    </div>
+    <div class="hero-image-wrapper">
+      <img src="images/ac762c61f242de96b2315c46d08eb7d986f85dd8.png" alt="Autonomous refinery in space" class="hero-image">
+    </div>
+  </div>
+</section>
+<section id="about" class="section-padding" style="background-color: var(--color-bg-dark-blue);">
+  <div class="container grid-2-col">
+    <div class="about-heading-wrapper">
+      <h2 class="about-heading">About Us</h2>
+    </div>
+    <div class="about-text-wrapper">
+      <p>We are building the machines that will power the next era of off-world industry.</p>
+      <p>Our self-running, rotating refinery systems create their own artificial gravity, separate materials by density, and process them into valuable resources, all in space or on planetary surfaces.</p>
+    </div>
+  </div>
+</section>
+<section id="tech-stack" class="section-padding">
+  <div class="container">
+    <h2 class="tech-stack-title">Technology Stack</h2>
+    <div class="tech-stack-grid">
+      <div class="tech-item">
+        <img src="images/f32ca5a288768a9b063c12fd5dc3553553da7b22.png" alt="Lucentia Core AI visualization" class="tech-item-img">
+        <div class="tech-item-content">
+          <h3 class="tech-item-heading">Lucentia Core AI</h3>
+          <p class="tech-item-text">Oversees, diagnoses, and optimizes refinery operations in real time</p>
+        </div>
+      </div>
+      <div class="tech-item">
+        <img src="images/052dd9f7a0668865e9032c3d603408c5d5bf9474.png" alt="Artificial Gravity Drum visualization" class="tech-item-img">
+        <div class="tech-item-content">
+          <h3 class="tech-item-heading">Artificial Gravity Drum</h3>
+          <p class="tech-item-text">Separates materials without Earth gravity</p>
+        </div>
+      </div>
+      <div class="tech-item">
+        <img src="images/f59558b67061d242ac5b972f33b542c5c4fb0203.png" alt="Thermal Processing System visualization" class="tech-item-img">
+        <div class="tech-item-content">
+          <h3 class="tech-item-heading">Thermal Processing System</h3>
+          <p class="tech-item-text">Melts and purifies metals, fuels, and waste</p>
+        </div>
+      </div>
+      <div class="tech-item">
+        <img src="images/641010afade7999d267ebabdccbaca768ee93ab9.png" alt="Vacuum Condensation Chamber visualization" class="tech-item-img">
+        <div class="tech-item-content">
+          <h3 class="tech-item-heading">Vacuum Condensation Chamber</h3>
+          <p class="tech-item-text">Turns vapor into solid usable materials</p>
+        </div>
+      </div>
+      <div class="tech-item">
+        <img src="images/e5c84c826e5ac7d1911967c1558fccd55431c337.png" alt="Autonomous Control Layer visualization" class="tech-item-img">
+        <div class="tech-item-content">
+          <h3 class="tech-item-heading">Autonomous Control Layer</h3>
+          <p class="tech-item-text">Full operations with minimal human intervention</p>
+        </div>
+      </div>
+      <div class="tech-item">
+        <img src="images/231b8e673f4d2f1a7f62df31110f066317c5ab19.png" alt="Modular Hardware Architecture visualization" class="tech-item-img">
+        <div class="tech-item-content">
+          <h3 class="tech-item-heading">Modular Hardware Architecture</h3>
+          <p class="tech-item-text">Adapts to any resource type and mission</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="products" class="section-padding" style="background-color: var(--color-bg-dark-blue);">
+  <div class="container grid-2-col">
+    <div class="products-image-wrapper">
+      <img src="images/121567c3c29cd613aca411aa6ce93fc86830bdba.png" alt="Orbital refinery unit" class="products-image">
+    </div>
+    <div class="products-content">
+      <h2 class="products-heading">Products</h2>
+      <p class="products-text">Our products are designed to revolutionize off-world industry. With cutting-edge technology, we enable efficient resource extraction and processing in space.</p>
+      <ul class="products-list">
+        <li><img src="images/9213_57959.svg" alt="orbit icon"><span>Orbital Refinery Units – For operations in low Earth orbit and deep space</span></li>
+        <li><img src="images/9213_57963.svg" alt="planet icon"><span>Surface Refinery Modules – For lunar or Mars deployments</span></li>
+        <li><img src="images/9213_57967.svg" alt="widgets icon"><span>Resource Conversion Kits – Add-on modules for specific outputs</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section id="applications" class="section-padding">
+  <div class="container grid-2-col">
+    <div class="applications-content">
+      <h2 class="applications-heading">Applications</h2>
+      <p class="applications-text">Our innovative solutions enable the construction of essential infrastructure in space. From fuel depots to habitats, we are paving the way for sustainable off-world living.</p>
+      <ul class="applications-list">
+        <li><img src="images/9213_58007.svg" alt="foundation icon"><span>Space Infrastructure – Build fuel depots, satellites, and habitats in orbit</span></li>
+        <li><img src="images/9213_58011.svg" alt="landslide icon"><span>Debris to Resource – Turn space junk into usable components</span></li>
+        <li><img src="images/9213_58015.svg" alt="globe icon"><span>Planetary Industry – Process materials on the Moon and Mars</span></li>
+      </ul>
+    </div>
+    <div class="applications-image-wrapper">
+      <img src="images/84efdc991d55fe7a2e2f0b5e9151637c190baa44.png" alt="Space infrastructure" class="applications-image">
+    </div>
+  </div>
+</section>
+<section id="why-now" class="section-padding" style="background-color: var(--color-bg-dark-blue);">
+  <div class="container grid-2-col">
+    <div class="why-now-image-wrapper">
+      <img src="images/f19f89f20cac9b3e6d45e8314b1a6b76d27467ad.png" alt="Abstract space industry visualization" class="why-now-image">
+    </div>
+    <div class="why-now-content">
+      <h2 class="why-now-heading">Why Now</h2>
+      <p class="why-now-text">With launch costs plummeting, the door to space industry is wide open. Now is the moment to transform space debris into valuable resources and build sustainable infrastructures beyond Earth.</p>
+      <ul class="why-now-list">
+        <li><img src="images/9213_58063.svg" alt="rocket launch icon"><span>Launch costs are at record lows</span></li>
+        <li><img src="images/9213_58067.svg" alt="space debris icon"><span>Space debris is at record highs</span></li>
+        <li><img src="images/9213_58071.svg" alt="deep space icon"><span>Deep space missions are accelerating</span></li>
+        <li><img src="images/9213_58075.svg" alt="lab icon"><span>No one has solved long-term infrastructure without Earth support</span></li>
+        <li><img src="images/9213_58079.svg" alt="robot icon"><span>Lucentia is built to work where humans can’t, or shouldn’t</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section id="cta" class="section-padding">
+  <div class="container grid-2-col">
+    <div class="cta-heading-wrapper">
+      <h2 class="cta-heading">Let’s Build the Industrial Layer of Space</h2>
+    </div>
+    <div class="cta-content-wrapper">
+      <p>Together, we can revolutionize how we harness resources beyond Earth. Partner with us to create a sustainable future in space.</p>
+      <div class="cta-actions">
+        <a href="#contact" class="btn cta-btn">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact" class="section-padding" style="background-color: var(--color-bg-dark-blue);">
+  <div class="container">
+    <div class="contact-top-content">
+      <div class="contact-heading-wrapper">
+        <h2 class="contact-heading">Get in Touch</h2>
+      </div>
+      <div class="contact-info-wrapper">
+        <div class="contact-item">
+          <img src="images/9213_57724.svg" alt="email icon">
+          <div class="contact-item-text">
+            <h3>Email</h3>
+            <a href="mailto:founder@lucentia.com">founder@lucentia.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <img src="images/9213_57729.svg" alt="phone icon">
+          <div class="contact-item-text">
+            <h3>Let’s Talk</h3>
+            <p>We’re happy to discuss collaborations, co-investment, or new ideas, just drop a line.</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <img src="images/9213_57734.svg" alt="location icon">
+          <div class="contact-item-text">
+            <h3>Where We Build</h3>
+            <p>Based in California. Building globally.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-image-wrapper">
+      <img src="images/1a3c22396a2092862691112fc46b028ccf1eb073.png" alt="Futuristic city skyline" class="contact-image">
+    </div>
+  </div>
+</section>
+<footer id="footer" class="site-footer section-padding">
+  <div class="container">
+    <div class="footer-top">
+      <a href="#hero" class="footer-logo">
+        <img src="images/8971a70686c7d3ab2fedb7757f6ca5b284ddd42d.png" alt="Fucentia Logo">
+      </a>
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#tech-stack">Technology</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#applications">Applications</a></li>
+          <li><a href="#why-now">Why Now</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <p class="copyright">© 2025 Lucentia. All rights reserved.</p>
+      <nav class="footer-legal-nav">
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookie Settings</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+  </div>
+</body>
